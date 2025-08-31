@@ -1,0 +1,132 @@
+body {
+  background-color: rgb(245, 231, 213);
+  background-image: linear-gradient(to right,rgb(245, 231, 213) , rgb(67, 98, 122))
+}
+h1 {
+  text-align: center;
+  color: rgb(34, 116, 139);
+}
+#paragraph {
+  text-align: center;
+  font-size: larger;
+  font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  font-style: italic;
+}
+.about-container {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  margin-top: 20px;
+}
+
+.profile-card {
+  max-width: 200px;
+  text-align: center;
+  background-color: #2d5c74;
+  padding: 20px;
+  border-radius: 15px;
+  color: white;
+  max-width: 250px; 
+  margin-bottom: 10px;
+}
+
+.about-text {
+  max-width: 12000;
+  text-align: center;
+  background-color: white;
+  color: rgb(53, 91, 124);
+
+}
+
+nav {
+  text-align: center;
+  background-color: rgb(69, 107, 126);
+  color: white;
+  padding: 15px;
+  margin: 15px;
+  font-weight: bold;
+  
+}
+nav a{
+  color:aliceblue;
+  margin: 15px;
+  text-decoration:dashed;
+  font-size: 30px;
+  font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif
+}
+
+#Education
+{
+  text-align: center;
+  padding: 15px;
+  padding-top: 0cap;
+  margin: 0 auto;
+  background-color:rgb(53, 91, 124); 
+  color: white;
+  width: 500px;
+}
+#Skills
+{
+  text-align: center;
+  padding: 15px;
+  padding-top: 0cap;
+  margin: 0 auto;
+  background-color: white;
+  color: rgb(53, 91, 124);
+  width: 500px;
+}
+#Experience
+{
+  text-align: center;
+  padding: 15px;
+  padding-top: 0cap;
+  margin: 0 auto;
+  background-color:rgb(53, 91, 124); 
+  color: white;
+  width: 500px;
+}
+#Projects
+{
+  text-align: center;
+  padding: 15px;
+  padding-top: 0cap;
+  margin: 0 auto;
+  background-color: white;
+  color: rgb(53, 91, 124);
+  width: 500px;
+}
+#Contact
+{
+  text-align: center;
+  padding: 15px;
+  padding-top: 0cap;
+  margin: 0 auto;
+  background-color: white;
+  color: rgb(53, 91, 124);
+  width: 500px;
+}
+
+footer {
+  text-align: center;
+}
+
+#name {
+  background-color:rgb(75, 117, 129);
+  max-width: fit-content;
+  font-size: large;
+  color:white;
+  padding: 10px;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  font-weight: bold;
+  border-radius: 2cap;
+  border: 10px;
+  padding-left: 10px;
+}
+img {
+  
+  border-radius: 5cap;
+  height: 300px;
+  object-fit: cover;
+  display: block;
+  margin: 0 auto;
+}
